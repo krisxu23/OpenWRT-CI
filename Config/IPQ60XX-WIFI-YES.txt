@@ -11,6 +11,7 @@ CONFIG_TARGET_qualcommax_ipq60xx=y
 #CONFIG_TARGET_DEVICE_qualcommax_ipq60xx_DEVICE_jdcloud_re-cs-02=y
 
 CONFIG_TARGET_DEVICE_qualcommax_ipq60xx_DEVICE_jdcloud_re-ss-01=y
+CONFIG_TARGET_DEVICE_PACKAGES_qualcommax_ipq60xx_DEVICE_jdcloud_re-ss-01="ipq-wifi-jdcloud_re-ss-01 luci-app-emmc-health luci-app-qmodem-next luci-app-diskman luci-app-partexp adb adb-enablemodem btrfs-progs xfs-mkfs xfs-fsck 7z unrar kmod-mt7921u kmod-mt76x2u kmod-rtw88-8821cu kmod-rtw88-8822bu kmod-rt2800-usb kmod-rtl8xxxu kmod-ath9k-htc"
 
 #CONFIG_TARGET_DEVICE_qualcommax_ipq60xx_DEVICE_link_nn6000-v1=y
 #CONFIG_TARGET_DEVICE_qualcommax_ipq60xx_DEVICE_link_nn6000-v2=y
